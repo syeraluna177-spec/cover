@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #0f2b1f, #000);
+            color: #b6ffe3;
+            min-height: 100vh;
+        }
+
+        nav {
+            padding: 20px 40px;
+            background: rgba(0,0,0,0.6);
+            box-shadow: 0 0 20px rgba(0,255,157,0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #00ff9d;
+            text-shadow: 0 0 10px #00ff9d;
+        }
+
+        nav a {
+            color: #b6ffe3;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #00ff9d;
+        }
+
+        .contact {
+            max-width: 900px;
+            margin: auto;
+            padding: 80px 25px;
+            animation: fadeIn 1.2s ease;
+            text-align: center;
+        }
+
+        .contact h1 {
+            color: #00ff9d;
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px #00ff9d;
+        }
+
+        .contact p {
+            margin-bottom: 40px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .contact-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,255,157,0.2);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 30px rgba(0,255,157,0.4);
+        }
+
+        .card h3 {
+            color: #00ff9d;
+            margin-bottom: 10px;
+        }
+
+        .card a {
+            color: #b6ffe3;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .card a:hover {
+            color: #00ff9d;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>MyWebsite</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="project.html">Project</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+
+<section class="contact">
+    <h1>Kontak Saya</h1>
+    <p>
+        Jika Anda ingin menghubungi saya untuk keperluan tugas,
+        diskusi, atau kerja sama, silakan melalui kontak di bawah ini.
+    </p>
+
+    <div class="contact-box">
+
+        <div class="card">
+            <h3>WhatsApp</h3>
+            <p>085648642815</p>
+            <a href="https://wa.me/6285648642815" target="_blank">Chat Sekarang</a>
+        </div>
+
+        <div class="card">
+            <h3>Email</h3>
+            <p>nandozainal467@gmail.com</p>
+            <a href="nandozainal467@gmail.com">Kirim Email</a>
+        </div>
+
+        <div class="card">
+            <h3>Instagram</h3>
+            <p>@zaijefyan</p>
+            <a href="https://instagram.com/ndo" target="_blank">Kunjungi Profil</a>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

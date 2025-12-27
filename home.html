@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Selamat Datang</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #0f2b1f, #000);
+            color: #b6ffe3;
+            min-height: 100vh;
+        }
+
+        nav {
+            padding: 20px 40px;
+            background: rgba(0, 0, 0, 0.6);
+            box-shadow: 0 0 20px rgba(0, 255, 157, 0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #00ff9d;
+            text-shadow: 0 0 10px #00ff9d;
+        }
+
+        nav a {
+            color: #b6ffe3;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ff9d;
+        }
+
+        .home {
+            max-width: 900px;
+            margin: auto;
+            padding: 80px 25px;
+            animation: fadeIn 1.3s ease;
+        }
+
+        .home h1 {
+            font-size: 36px;
+            color: #00ff9d;
+            text-shadow: 0 0 15px #00ff9d;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .home p {
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #00ff9d;
+            font-weight: 500;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .home h1 {
+                font-size: 28px;
+            }
+
+            .home p {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>MyWebsite</h2>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Tentang</a>
+            <a href="#">Project</a>
+            <a href="#">Kontak</a>
+        </div>
+    </nav>
+
+    <section class="home">
+        <h1>Selamat Datang di Website Saya</h1>
+
+        <p>
+            Terima kasih telah meluangkan waktu untuk mengunjungi website ini.
+            Website ini dibuat sebagai ruang digital yang menghadirkan informasi,
+            karya, dan berbagai hal yang mencerminkan perjalanan, pemikiran,
+            serta tujuan yang ingin saya bagikan kepada dunia.
+        </p>
+
+        <p>
+            Di sini, Anda akan menemukan berbagai konten yang disusun dengan
+            penuh perhatian, mulai dari <span class="highlight">profil diri</span>,
+            <span class="highlight">project</span>, hingga berbagai pengalaman
+            yang telah saya jalani. Setiap bagian dirancang agar mudah diakses,
+            nyaman dibaca, dan tetap memiliki sentuhan estetika modern.
+        </p>
+
+        <p>
+            Website ini bukan hanya sekadar tampilan, tetapi juga menjadi
+            representasi dari semangat untuk terus berkembang, belajar,
+            dan menciptakan sesuatu yang bernilai. Saya percaya bahwa
+            setiap langkah kecil yang konsisten dapat membawa perubahan besar
+            di masa depan.
+        </p>
+
+        <p>
+            Semoga kehadiran website ini dapat memberikan kesan positif,
+            inspirasi, atau bahkan membuka peluang untuk berkolaborasi.
+            Jangan ragu untuk menjelajahi setiap menu yang tersedia
+            dan menghubungi saya jika ada hal yang ingin didiskusikan.
+        </p>
+    </section>
+
+</body>
+</html>
